@@ -1,0 +1,32 @@
+.g{
+    background-color: rgb(212, 96, 0);
+    height: 300px;
+    border-radius: 50px;
+}
+body{
+    background-color: antiquewhite;
+}
+.k1{
+    margin-left: 40%;
+}
+.k2{
+    background-color: rgb(157, 189, 218);
+    position: fixed;
+    z-index: 1;
+    margin-top: -150;
+    height: 50px;
+    border-radius: 50px;
+    width: 80%;
+    left: 10%;
+    text-align: center;
+box-shadow: 0 0 30px;
+
+}
+body{
+    background-color: rgb(255, 182, 154);
+}
+.gfg{
+    height: 80px;
+  border-radius: 100px;
+  margin-left: 500px;
+}
